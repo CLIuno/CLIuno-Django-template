@@ -41,12 +41,6 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Migrations (regenerated)
-**/migrations/
-
-# uv
-uv.lock
-
 # uploaded images
 uploads/*
 !uploads/.gitkeep

@@ -18,11 +18,8 @@ COPY . .
 # Remove .env if it exists and use production env
 RUN rm -f .env && cp .env.production .env
 
-# Run migrations and collect static
-RUN uv run python manage.py collectstatic --noinput 2>/dev/null || true
-
 # Expose port
 EXPOSE 8000
 
-# Start the server
-CMD ["uv", "run", "python", "manage.py", "runserver", "0.0.0.0:8000"]
+# Create or update the tables, then start the server
+CMD ["sh", "-c", "uv run python manage.py migrate --noinput && exec uv run python manage.py runserver 0.0.0.0:8000"]
