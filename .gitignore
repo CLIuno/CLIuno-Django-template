@@ -41,10 +41,6 @@ ENV/
 .DS_Store
 Thumbs.db
 
-
-# uv
-uv.lock
-
 # uploaded images
 uploads/*
 !uploads/.gitkeep
