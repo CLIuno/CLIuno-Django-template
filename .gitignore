@@ -41,8 +41,6 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Migrations (regenerated)
-**/migrations/
 
 # uv
 uv.lock
