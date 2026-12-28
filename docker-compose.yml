@@ -11,6 +11,9 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+    environment:
+      SECRET_KEY: ${SECRET_KEY:?Set SECRET_KEY}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?Set JWT_SECRET_KEY}
     ports:
       - "8000:8000"
 
